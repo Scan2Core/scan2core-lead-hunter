@@ -10101,6 +10101,27 @@
     "enriched": "none"
   },
   {
+    "name": "Public Works Facilities Safety Systems",
+    "source": "City Bids - Marysville",
+    "url": "https://www.marysvillewa.gov/Bids.aspx",
+    "city": "Marysville",
+    "county": "Snohomish",
+    "state": "WA",
+    "priority": 6,
+    "type": "Public Bid",
+    "bid_number": "13",
+    "close_date": "1/13/2027",
+    "description": "The City of Marysville is requesting Statements of Qualifications from qualified architectural and engineering firms to assess the identified Public Works facilities and recommend safety-system upgrades and improvements. The selected consultant or consultant team will evaluate existing facility cond",
+    "direct_url": "https://www.marysvillewa.gov/bids.aspx?bidID=13",
+    "found_date": "2026-12-01T08:58:31.470680",
+    "contact_name": "",
+    "contact_title": "",
+    "contact_department": "",
+    "contact_email": "tbauccioteschlog@marysvillewa.gov",
+    "contact_phone": "",
+    "enriched": "ai_partial"
+  },
+  {
     "name": "Guardrail Solutions for Lift Stations",
     "source": "City Bids - Marysville",
     "url": "https://www.marysvillewa.gov/Bids.aspx",
