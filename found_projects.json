@@ -1,5 +1,26 @@
 [
   {
+    "name": "Establish use as stacked multifamily apartment units with parking per land use code. Const @ 1820 N 45TH ST",
+    "source": "Permits - Seattle",
+    "url": "https://data.seattle.gov/resource/76t5-zqzr.json",
+    "city": "Seattle",
+    "county": "King",
+    "state": "WA",
+    "priority": 10,
+    "type": "Permit",
+    "bid_number": "7113735-CN",
+    "close_date": "",
+    "description": "1820 N 45TH ST · est $13,308,776 · Residential · Reviews In Process",
+    "direct_url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7113735-CN",
+    "found_date": "2026-12-07T01:15:31.052189",
+    "contact_name": "",
+    "contact_title": "",
+    "contact_department": "",
+    "contact_email": "",
+    "contact_phone": "",
+    "enriched": "none"
+  },
+  {
     "name": "Phased Project: Establish use as apartments per land use code. Construct mixed-use apartme @ 2520 32ND AVE W",
     "source": "Permits - Seattle",
     "url": "https://data.seattle.gov/resource/76t5-zqzr.json",
