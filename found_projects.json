@@ -7350,6 +7350,27 @@
     "enriched": "none"
   },
   {
+    "name": "21st Street SE Sewer Replacement",
+    "source": "City Bids - Puyallup",
+    "url": "https://www.cityofpuyallup.org/Bids.aspx",
+    "city": "Puyallup",
+    "county": "Pierce",
+    "state": "WA",
+    "priority": 8,
+    "type": "Public Bid",
+    "bid_number": "419",
+    "close_date": "12/23/2026",
+    "description": "Request for Qualifications Publication Date/Time: 12/9/2026 6:00 AM Closing Date/Time: 12/23/2026 2:00 PM Contact Person: Kyle Young, P.E., Civil Engineer Phone: (253) 435-3641 Email: KYoung@puyallupwa.gov Return To Main Bid Postings Page Live Edit Police Library Municipal Court Parks & Recreation M",
+    "direct_url": "https://www.cityofpuyallup.org/bids.aspx?bidID=419",
+    "found_date": "2026-12-10T08:19:02.266301",
+    "contact_name": "Kyle Young",
+    "contact_title": "P.E., Civil Engineer",
+    "contact_department": "",
+    "contact_email": "KYoung@puyallupwa.gov",
+    "contact_phone": "",
+    "enriched": "ai_partial"
+  },
+  {
     "name": "On-Call Stormwater Treatment Facility Repairs",
     "source": "City Bids - Marysville",
     "url": "https://www.marysvillewa.gov/Bids.aspx",
