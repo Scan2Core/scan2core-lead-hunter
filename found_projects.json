@@ -10248,6 +10248,27 @@
     "enriched": "none"
   },
   {
+    "name": "Request for Proposals - Puyallup Destination Marketing",
+    "source": "City Bids - Puyallup",
+    "url": "https://www.cityofpuyallup.org/Bids.aspx",
+    "city": "Puyallup",
+    "county": "Pierce",
+    "state": "WA",
+    "priority": 6,
+    "type": "Public Bid",
+    "bid_number": "421",
+    "close_date": "2/1/2027",
+    "description": "Request for Proposal Publication Date/Time: 12/22/2026 3:00 AM Closing Date/Time: 2/1/2027 4:00 PM Contact Person: Public Affairs Officer Tulika Makharia Email: tmakharia@puyallupwa.gov Return To Main Bid Postings Page Live Edit Police Library Municipal Court Parks & Recreation Meeting Agendas Pay M",
+    "direct_url": "https://www.cityofpuyallup.org/bids.aspx?bidID=421",
+    "found_date": "2026-12-22T23:52:24.229241",
+    "contact_name": "",
+    "contact_title": "",
+    "contact_department": "",
+    "contact_email": "tmakharia@puyallupwa.gov",
+    "contact_phone": "",
+    "enriched": "ai_partial"
+  },
+  {
     "name": "Interstate 5 Port of Tacoma Road Interchange – Resource Assets",
     "source": "City Bids - Fife",
     "url": "https://www.cityoffife.org/Bids.aspx",
