@@ -1,5 +1,26 @@
 [
   {
+    "name": "Land Use Application to allow a 7-story 258-unit apartment building. Parking for 121 vehic @ 5722 35TH AVE S",
+    "source": "Permits - Seattle",
+    "url": "https://data.seattle.gov/resource/76t5-zqzr.json",
+    "city": "Seattle",
+    "county": "King",
+    "state": "WA",
+    "priority": 10,
+    "type": "Permit",
+    "bid_number": "7175713-EX",
+    "close_date": "",
+    "description": "5722 35TH AVE S · est $60,000,000 · Residential · Reviews In Process",
+    "direct_url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7175713-EX",
+    "found_date": "2026-12-23T23:45:04.442532",
+    "contact_name": "",
+    "contact_title": "",
+    "contact_department": "",
+    "contact_email": "",
+    "contact_phone": "",
+    "enriched": "none"
+  },
+  {
     "name": "Three pilot infiltration tests (PITs) and three geotechnical sonic core exploration boring @ 4034 WEST MARGINAL WAY SW",
     "source": "Permits - Seattle",
     "url": "https://data.seattle.gov/resource/76t5-zqzr.json",
